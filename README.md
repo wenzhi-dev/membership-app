@@ -45,7 +45,6 @@ A membership management system
 
 3. **Install Node dependencies & build assets**
    ```bash
-   nvm use 21
    npm install
    npx vite build
    ```
@@ -67,7 +66,12 @@ A membership management system
    php artisan migrate:fresh --seed
    ```
 
-6. **Start the development server**
+6. **Create storage symlink** (required for uploaded photos to be accessible)
+   ```bash
+   php artisan storage:link
+   ```
+
+7. **Start the development server**
    ```bash
    php artisan serve
    ```
